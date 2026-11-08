@@ -40,7 +40,7 @@ For local development, keep the SQLite database private and back it up. `data/` 
 2. Run [`supabase/schema.sql`](./supabase/schema.sql) to create or update the private RSVP table, including its wishes column. Row-level security is enabled, and public `anon`/`authenticated` roles have no table access.
 3. In the Supabase project settings, copy the **Project URL** and **service_role** API key. In Vercel, add them as `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` environment variables for Production (and Preview if desired). Never use the service-role key in frontend code or commit it.
 4. Redeploy the Vercel project. The form posts to the same-origin `/api/rsvp` function, which upserts the RSVP without exposing a read endpoint.
-5. To view or export replies, use the Supabase Table Editor for `public.rsvps` and its CSV export. Keep access to the Supabase dashboard restricted to the hosts.
+5. To view or export replies, use the Supabase Table Editor for `public.allfunc_rsvps` and its CSV export. Keep access to the Supabase dashboard restricted to the hosts.
 
 Local `npm run dev` continues to use SQLite. To test the live Supabase integration, submit a test response on a Vercel Preview deployment and then remove it from the Supabase Table Editor.
 
