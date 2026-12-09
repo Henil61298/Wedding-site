@@ -374,8 +374,25 @@ h3 {
 .event.henil-mandva .event-scrim {
   background: linear-gradient(#07364b1c 0%, #07364b26 44%, #07364bd9 100%);
 }
+.event.henil-mandva .event-art {
+  filter: blur(4px);
+  transform: scale(1.05);
+}
+.event.vidhi-mandva .event-art {
+  filter: blur(4px);
+  transform: scale(1.05);
+}
+.event.vidhi-mandva {
+  background: #3a130e;
+  border-color: #c49a62;
+}
 .event.vidhi-mandva .event-scrim {
-  background: linear-gradient(#11192f12 0%, #11192f26 44%, #11192fe0 100%);
+  background: linear-gradient(#2c09070a 0%, #2c09072e 44%, #26100ceb 100%);
+}
+.event.vidhi-mandva strong {
+  color: #fff0dc;
+  border-color: #dfb46a;
+  background: #65261dbc;
 }
 .event.henil-mandva .event-description,
 .event.henil-mandva .event-time,
@@ -1585,10 +1602,13 @@ footer > span {
   border: 8px solid #fffdf3;
   box-shadow: 0 15px 35px #29312015;
 }
-.film-frame > video {
+.film-frame > video,
+.film-frame > iframe {
   display: block;
   width: 100%;
   height: 100%;
+}
+.film-frame > video {
   object-fit: contain;
 }
 .film-coming {

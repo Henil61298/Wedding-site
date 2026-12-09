@@ -1,4 +1,4 @@
-// Edit event details here when the timings are confirmed.
+// Edit event details here.
 export const wedding = {
   names: ["Henil Shah", "Vidhi Mehta"],
   dates: "1st & 2nd February 2027",
@@ -9,7 +9,7 @@ export const wedding = {
   media: {
     music: "/media/a-thousand-years.mp3",
     chapterVideo: "/media/chapter-background.mp4",
-    film: "/media/our-film.mp4",
+    film: "https://www.youtube.com/embed/oQcHUCNkp0s",
   },
   mapEmbed:
     "https://maps.google.com/maps?q=Waves%20Club%20Vadodara%20%4022.2865618%2C73.1319254&z=16&output=embed",
@@ -221,8 +221,9 @@ export const wedding = {
       number: "04",
       label: "A BLESSED BEGINNING",
       date: "2nd February 2027",
-      time: "8 AM",
-      art: "https://cdn.magicdecor.in/com/2023/08/29165232/Blue-Ganesha-Wallpaper.jpg",
+      time: "10 AM",
+      theme: "Ladies: Gharchola, Bandhani or Panetar; Men: kurta-pyjama sets",
+      art: "/event-vidhi-mandva.jpeg",
       description: "A cherished family ritual before the wedding ceremony.",
     },
     {
@@ -231,7 +232,7 @@ export const wedding = {
       number: "05",
       label: "OUR FOREVER BEGINS",
       date: "2nd February 2027",
-      time: "To be announced",
+      times: ["Varghodo time: 5 PM", "Hastamedap time: 8 PM"],
       art: "/event-wedding.png",
       description:
         "Join us as we begin our forever, surrounded by your love and blessings.",

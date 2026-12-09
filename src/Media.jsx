@@ -133,7 +133,6 @@ export function MusicPlayer() {
   );
 }
 export function WeddingFilm() {
-  const available = useMediaAvailable(wedding.media.film, "video");
   return (
     <section className="film-section" id="film">
       <p className="eyebrow">A LITTLE FILM, A LOT OF LOVE</p>
@@ -143,28 +142,13 @@ export function WeddingFilm() {
         <i>deserve to be relived.</i>
       </h2>
       <div className="film-frame">
-        {available ? (
-          <video
-            src={wedding.media.film}
-            controls
-            playsInline
-            preload="metadata"
-            poster="/portrait.png"
-            aria-label="Henil and Vidhi's film"
-          />
-        ) : (
-          <div className="film-coming">
-            <img
-              src="/portrait.png"
-              alt="Henil and Vidhi together"
-              loading="lazy"
-            />
-            <div>
-              <Play size={34} strokeWidth={1} />
-              <p>Our film is coming soon.</p>
-            </div>
-          </div>
-        )}
+        <iframe
+          src={wedding.media.film}
+          title="Henil and Vidhi's wedding film"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
       </div>
     </section>
   );

@@ -729,7 +729,15 @@ export default function App() {
                   <p className="event-description">{e.description}</p>
                   <div className="event-details">
                     <p className="event-date">{e.date}</p>
-                    <p className="event-time">Time: {e.time}</p>
+                    {e.times ? (
+                      e.times.map((time) => (
+                        <p className="event-time" key={time}>
+                          {time}
+                        </p>
+                      ))
+                    ) : (
+                      <p className="event-time">Time: {e.time}</p>
+                    )}
                     {e.theme && <strong>Theme: {e.theme}</strong>}
                   </div>
                   <p className="event-venue">Waves Club Resort, Vadodara</p>
