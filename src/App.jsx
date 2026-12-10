@@ -780,7 +780,7 @@ export default function App() {
         <span className="scroll-cue-mouse" aria-hidden="true">
           <span className="scroll-cue-wheel" />
         </span>
-        <span className="scroll-cue-label">Keep scrolling</span>
+        <span className="scroll-cue-label">Scroll</span>
         <ArrowDown className="scroll-cue-arrow" size={20} aria-hidden="true" />
       </div>
       <footer>
