@@ -278,16 +278,6 @@ function Entrance() {
         <a href="#celebrations" className="skip-intro">
           Skip to invitation
         </a>
-        <div
-          className="opening-cue"
-          style={{ opacity: 1 - clamp(progress / 0.08) }}
-        >
-          <span className="scroll-cue-mouse" aria-hidden="true">
-            <span className="scroll-cue-wheel" />
-          </span>
-          <span className="scroll-cue-label">Scroll down to begin</span>
-          <ArrowDown className="scroll-cue-arrow" size={20} aria-hidden="true" />
-        </div>
       </div>
     </section>
   );
@@ -786,6 +776,13 @@ export default function App() {
         <WeddingFilm />
         <RSVP />
       </main>
+      <div className="opening-cue">
+        <span className="scroll-cue-mouse" aria-hidden="true">
+          <span className="scroll-cue-wheel" />
+        </span>
+        <span className="scroll-cue-label">Keep scrolling</span>
+        <ArrowDown className="scroll-cue-arrow" size={20} aria-hidden="true" />
+      </div>
       <footer>
         <Sparkles size={23} strokeWidth={1} />
         <p>Come for the wedding. Stay for the memories.</p>
