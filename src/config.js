@@ -189,7 +189,7 @@ export const wedding = {
       number: "01",
       label: "A BLESSED BEGINNING",
       date: "1st February 2027",
-      time: "7 AM",
+      time: "10 AM",
       art: "https://www.baltimoretemple.org/wp-content/uploads/2023/07/Mahaveer-1536x1118.jpg",
       description: "A cherished family ritual to begin the celebrations.",
     },
@@ -199,7 +199,7 @@ export const wedding = {
       number: "02",
       label: "THE GOLDEN BEGINNING",
       date: "1st February 2027",
-      time: "10 AM onwards",
+      time: "11 AM onwards",
       theme: "Sky blue colour",
       art: "/event-haldi.png",
       description:
